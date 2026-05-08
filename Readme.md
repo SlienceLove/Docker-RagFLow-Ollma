@@ -1,5 +1,5 @@
 # Ragflow框架本地化大模型部署流程
-## 首先安装Doecker，wsl，ollma需要去官网或者github上拉取
+## 首先安装Doecker，wsl，ollma需要去官网或者github上拉取 不会安装的看文档 https://ragflow.com.cn/docs 和 https://blog.csdn.net/weixin_44301630/article/details/122390018
 ###在Docker目录下启动服务<img width="1270" height="720" alt="image" src="https://github.com/user-attachments/assets/4af3624e-0017-4d8f-b985-3baeee90d585" />
 ### 之后打开本地页面默认是80端口 <img width="898" height="842" alt="image" src="https://github.com/user-attachments/assets/af3dcbeb-b941-4ef0-88e7-5aea03923556" />
 ### 在这里需要配置与Ollma下载所对应的llm模型  一般需要三个模型  <img width="1492" height="902" alt="image" src="https://github.com/user-attachments/assets/f0a1bcca-a271-412e-910f-d0e55ddea213" />
